@@ -9,3 +9,5 @@
 - [完整 AI 知識庫 (llms-full.txt)](llms-full.txt)
 - [結構化中繼資料 (app.json)](app.json)
 - [網站地圖 (sitemap.xml)](sitemap.xml)
+
+[繁體中文首頁原始檔](index.html) · [英文首頁原始檔](en.html) · [隱私權頁面](privacy.html)
